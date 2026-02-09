@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Gajraj+One&display=swap');
+.navbar{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(77, 74, 75);
+    color: rgb(187, 187, 189);
+    padding: 0 40PX;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+ul li{ 
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    color: rgb(232, 236, 240);
+    font-family: "Gajraj One", sans-serif;
+     font-size: 20px;
+}
+.icons{
+display: flex;
+gap: 20px;
+}
+h1{
+font-family: "Gajraj One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.black{
+ background-color: rgb(104, 94, 94);
+
+
+
+
+}
+
+.para{
+   font-family: "Gajraj One", sans-serif;
+   font-size: 15px;
+
+}
+
+.squad{
+   
+    font-family: "Gajraj One", sans-serif;
+   font-size: 15px;
+ background-color: rgb(104, 94, 94);
+
+  
+
+}
+.black-bulls{
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ gap: 5px;
+
+
+
+}
